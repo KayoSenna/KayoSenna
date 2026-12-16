@@ -1,86 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" role="img" aria-labelledby="title desc">
-<title id="title">Kayo Senna · Full Stack Developer</title><desc id="desc">Um K em pixels, inspirado no calendário de contribuições.</desc>
-<defs><linearGradient id="bg"><stop stop-color="#0d181e"/><stop offset="1" stop-color="#10272d"/></linearGradient></defs>
-<style>.k{animation:lightup 680ms cubic-bezier(.2,.75,.25,1) both}@keyframes lightup{from{opacity:.19}to{opacity:1}}@media(prefers-reduced-motion:reduce){.k{animation:none!important}}</style>
-<rect x="1" y="1" width="878" height="248" rx="25" fill="url(#bg)" stroke="#25474c"/>
-<rect x="28" y="31" width="179" height="188" fill="#25474c" opacity=".44" rx="12"/>
-<rect x="228" y="37" width="1" height="176" fill="#25474c" opacity=".44" rx="12"/>
-<rect  x="48" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="66" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="84" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="120" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="138" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="156" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="174" y="48" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="65" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:89ms" x="66" y="65" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="65" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="65" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="120" y="65" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="138" y="65" width="13" height="13" rx="3" fill="#194448"/>
-<rect class="k" style="animation-delay:399ms" x="156" y="65" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="174" y="65" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="82" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:116ms" x="66" y="82" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="82" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="82" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="120" y="82" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:364ms" x="138" y="82" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="156" y="82" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="174" y="82" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="48" y="99" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:143ms" x="66" y="99" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="99" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="99" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:329ms" x="120" y="99" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="138" y="99" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="156" y="99" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="174" y="99" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="116" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:170ms" x="66" y="116" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect class="k" style="animation-delay:232ms" x="84" y="116" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect class="k" style="animation-delay:294ms" x="102" y="116" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="120" y="116" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="138" y="116" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="156" y="116" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="174" y="116" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:197ms" x="66" y="133" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:383ms" x="120" y="133" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="138" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="156" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="174" y="133" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="150" width="13" height="13" rx="3" fill="#194448"/>
-<rect class="k" style="animation-delay:224ms" x="66" y="150" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="150" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="150" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="120" y="150" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:472ms" x="138" y="150" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="156" y="150" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="174" y="150" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="167" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect class="k" style="animation-delay:251ms" x="66" y="167" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="84" y="167" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="167" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="120" y="167" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="138" y="167" width="13" height="13" rx="3" fill="#194448"/>
-<rect class="k" style="animation-delay:561ms" x="156" y="167" width="13" height="13" rx="3" fill="#75e1cb"/>
-<rect  x="174" y="167" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="48" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="66" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="84" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="102" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="120" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="138" y="184" width="13" height="13" rx="3" fill="#0e3437"/>
-<rect  x="156" y="184" width="13" height="13" rx="3" fill="#194448"/>
-<rect  x="174" y="184" width="13" height="13" rx="3" fill="#194448"/>
-<circle cx="268" cy="67" r="4" fill="#75e1cb"/>
-<text x="282" y="72" fill="#75e1cb" font-family="DejaVu Sans Mono,monospace" font-size="13" letter-spacing="2">FULL STACK DEVELOPER</text>
-<text x="262" y="139" fill="#e8f6f3" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="58">Kayo Senna</text>
-<path d="M266 165 H841" stroke="#25474c"/>
-<text x="266" y="195" fill="#abc7c5" font-family="DejaVu Sans,sans-serif" font-size="19">Aplicações web · APIs REST · Integrações</text>
-<text x="841" y="195" text-anchor="end" fill="#abc7c5" font-family="DejaVu Sans Mono,monospace" font-size="13">ANGULAR · JAVA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 185" role="img" aria-labelledby="title desc">
+  <title id="title">Kayo Senna · Engenharia de software · Full Stack</title>
+  <desc id="desc">Nome e área de atuação em fundo grafite com um detalhe azul aço.</desc>
+  <rect x="0.5" y="0.5" width="879" height="184" rx="12" fill="#181b20" stroke="#383e47"/>
+  <path d="M48 35H832" stroke="#383e47"/>
+  <path d="M48 35H104" stroke="#8babc4" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="48" y="105" fill="#f1f3f5" font-size="64" font-weight="700" letter-spacing="-1.5">Kayo Senna</text>
+    <text x="48" y="148" fill="#a7bfd1" font-size="29" font-weight="500">Engenharia de software · Full Stack</text>
+  </g>
 </svg>
